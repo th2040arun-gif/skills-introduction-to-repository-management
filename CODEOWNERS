@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @th2040arun-gif
+/src/backend/database.py      @th2040arun-gif
+/src/backend/routers/auth.py  @th2040arun-gif
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @th2040arun-gif
